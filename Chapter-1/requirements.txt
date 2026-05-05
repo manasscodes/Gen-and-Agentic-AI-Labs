@@ -1,0 +1,15 @@
+langchain
+langchain-core
+langchain-community
+python-dotenv
+langchain-openai
+langgraph
+langchain-groq
+langchain-google-genai
+langchain-mistralai
+faiss-cpu
+tiktoken
+uvicorn
+requests
+langchain_huggingface
+streamlit
